@@ -36,11 +36,11 @@ endif()
 
 # sendspin-cpp
 
-# A fork commit with SourceRole::set_metadata() and an always-reported signal
-# (Sendspin/spec#335) until they are in a sendspin-cpp release.
+# A fork commit with SourceRole::set_metadata() (Sendspin/spec#369) on top of sendspin-cpp main,
+# whose always-reported signal (Sendspin/spec#335) is not in a release yet.
 set(SENDSPIN_GIT_REPOSITORY "https://github.com/meiser79/sendspin-cpp.git" CACHE STRING
     "sendspin-cpp git repository to build against")
-set(SENDSPIN_GIT_TAG "69a4911394845604b37ece62387136d9ff3816bd" CACHE STRING
+set(SENDSPIN_GIT_TAG "ad2320ce681b4f8f83745caf16ef1553a47e0453" CACHE STRING
     "sendspin-cpp git tag or commit to build against")
 
 # player, metadata, controller (group transport verbs) and source; no FORCE, so -D overrides still win.
